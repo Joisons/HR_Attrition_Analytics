@@ -1,4 +1,4 @@
-# 👥 HR Employee Attrition Analytics
+# HR Employee Attrition Analytics
 
 Predicting which employees are at risk of leaving, using the IBM HR Analytics dataset, so HR can intervene proactively rather than reactively.
 
@@ -75,10 +75,7 @@ jupyter
 - Validate that interventions (workload changes, comp adjustments) actually reduce predicted risk.
 - Audit for protected-attribute bias before any operational use.
 
-## Data Source & License
+## Data Source
 
 IBM HR Analytics Employee Attrition & Performance dataset, originally published by IBM/Kaggle for educational use.
 
-## License
-
-MIT
